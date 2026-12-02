@@ -1,0 +1,9 @@
+[submodule "app"]
+	path = app
+	url = https://github.com/bank-learning-project/app.git
+[submodule "banking"]
+	path = banking
+	url = https://github.com/bank-learning-project/banking.git
+[submodule "orm"]
+	path = orm
+	url = https://github.com/bank-learning-project/orm.git
